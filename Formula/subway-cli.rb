@@ -1,25 +1,25 @@
 class SubwayCli < Formula
   desc "NYC Subway arrivals and service alerts in your terminal"
   homepage "https://github.com/ghaliomar/subway-cli"
-  version "0.1.0"
+  version "0.2.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/ghaliomar/subway-cli/releases/download/v0.1.0/subway-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "e708691f443938aa4c93bd49ac26ff4a505bc4fbf41a4b0a0e9827cbd70c2beb"
+      url "https://github.com/ghaliomar/subway-cli/releases/download/v0.2.0/subway-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "b55b975cf7a1c80b9409a266d4383ccfc4d4e739a3dc25541a9d77a66fc3b557"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ghaliomar/subway-cli/releases/download/v0.1.0/subway-cli-x86_64-apple-darwin.tar.xz"
-      sha256 "0e1eb6171935228e5b768e9570fd59475ab991ecbdbb43c2734ac762da50f234"
+      url "https://github.com/ghaliomar/subway-cli/releases/download/v0.2.0/subway-cli-x86_64-apple-darwin.tar.xz"
+      sha256 "20686c345094c953d223c9db31e5457356465f7572a16d0a16afd4484cbb10af"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/ghaliomar/subway-cli/releases/download/v0.1.0/subway-cli-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "bcc93ee38943af60055765179abc952bd456d3fbaa3d887deade09f243c28d9f"
+      url "https://github.com/ghaliomar/subway-cli/releases/download/v0.2.0/subway-cli-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "0702f0ab63dd147dd1b3b0ce1051d9e0b5e99dde96f1d97b18fdabae7485bfd6"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ghaliomar/subway-cli/releases/download/v0.1.0/subway-cli-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "a8a8b18adbd4984d234af3a9ccffa89ffc305e63770f599a418dc9ee2233b05f"
+      url "https://github.com/ghaliomar/subway-cli/releases/download/v0.2.0/subway-cli-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "c249cb546010c1b5f8079cf51bdd8248c86b51c7f05fa17abfff4fe53de10131"
     end
   end
   license "MIT"
